@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.hist-root {
+  min-height: 100vh;
+  background: #fafaf9;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #111;
+}
+
+/* ── Navbar ── */
+.hist-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  border-bottom: 1px solid #e8e8e4;
+  background: #fff;
+}
+
+.hist-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  font-family: inherit;
+  color: #444;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.hist-back-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.hist-back-btn:hover {
+  background: #f5f5f3;
+  border-color: #ccc;
+}
+
+.hist-brand {
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  color: #111;
+}
+
+/* ── Main ── */
+.hist-main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+/* ── Header ── */
+.hist-header {
+  margin-bottom: 32px;
+}
+
+.hist-header h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.hist-header p {
+  font-size: 0.875rem;
+  color: #888;
+}
+
+/* ── States ── */
+.hist-state {
+  text-align: center;
+  padding: 40px 0;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.hist-error {
+  color: #c0392b;
+}
+
+/* ── Empty state ── */
+.hist-empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hist-empty-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 20px;
+  color: #ccc;
+}
+
+.hist-empty-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.hist-empty h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.hist-empty p {
+  font-size: 0.875rem;
+  color: #999;
+  margin-bottom: 24px;
+}
+
+.hist-start-btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.hist-start-btn:hover {
+  background: #333;
+}
+
+/* ── Card list ── */
+.hist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hist-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid #e8e8e4;
+  border-radius: 10px;
+  padding: 16px 20px;
+  transition: border-color 0.15s;
+}
+
+.hist-card:hover {
+  border-color: #ccc;
+}
+
+.hist-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hist-icon {
+  width: 38px;
+  height: 38px;
+  background: #f5f5f3;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #555;
+}
+
+.hist-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.hist-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.hist-code {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #111;
+  letter-spacing: 0.2px;
+}
+
+.hist-date {
+  font-size: 0.78rem;
+  color: #999;
+}
+
+/* ── Rejoin button ── */
+.hist-rejoin-btn {
+  background: none;
+  border: 1px solid #e0e0e0;
+  border-radius: 7px;
+  padding: 7px 16px;
+  font-size: 0.82rem;
+  font-family: inherit;
+  color: #444;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+
+.hist-rejoin-btn:hover {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .hist-nav {
+    padding: 16px 20px;
+  }
+  .hist-main {
+    padding: 32px 16px;
+  }
+  .hist-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .hist-rejoin-btn {
+    align-self: flex-end;
+  }
+}
+
+
+/* ─── Dark Theme Support ─── */
+[data-theme="dark"] .hist-root {
+  background: #111214;
+  color: #f3f4f6;
+}
+
+[data-theme="dark"] .hist-nav {
+  background: #18191c;
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .hist-brand {
+  color: #fff;
+}
+
+[data-theme="dark"] .hist-back-btn {
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #ddd;
+}
+
+[data-theme="dark"] .hist-header h1 {
+  color: #fff;
+}
+
+[data-theme="dark"] .hist-header p {
+  color: #9ca3af;
+}
+
+[data-theme="dark"] .hist-card {
+  background: #1c1e22;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .hist-code {
+  color: #fff;
+}
+
+[data-theme="dark"] .hist-icon {
+  background: rgba(255, 255, 255, 0.08);
+}
